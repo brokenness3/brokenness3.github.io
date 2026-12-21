@@ -152,6 +152,108 @@ main.wide{width:min(100% - 32px,920px)}
 @media(hover:hover){.entry:hover,.door:hover,.pick:not(:disabled):hover{border-color:#7057dd;box-shadow:0 3px 14px #50449812}}
 @media(max-width:740px){.catalog,.reports{grid-template-columns:1fr}.entry{padding:14px;gap:10px}.tile{width:36px;height:38px}.entry svg{width:22px}.catalog{gap:10px}}
 @media(max-width:540px){main.wide{width:100%}.landing .setup{padding-block:26px}.landing h2{font-size:1.5rem}.door{padding:18px 13px;gap:12px}.door .tile{width:42px;height:44px}.door strong{font-size:1.1rem}.door small,.facts,.entry small{font-size:.9rem}.capbar{margin-bottom:10px}.capbar .text{font-size:.95rem}.scene{padding:12px}.paper{padding:14px}.lead{font-size:1rem}.file{font-size:.94rem;padding:10px 7px}.sheet th,.sheet td{font-size:.81rem;padding:9px 2px}.tree{padding-left:9px;margin-left:4px}.lesson .tag{font-size:.89rem}.pair .pick{padding:8px}.facts{padding-top:9px}.scene pre{font-size:.9rem;padding:10px}.lesson .actions .btn{font-size:.96rem}.lesson .btn.text{padding-inline:0;width:auto;background:none;color:var(--purple)}}
+main.screen{width:min(1120px,100% - 32px);padding:22px 0}
+.screen .card{padding:0 15px 10px;overflow:hidden;border-radius:20px}
+.playerHead,.controls,.media,.turn,.markers,.speaker,.begin{display:flex;align-items:center}
+.playerHead,.controls{justify-content:space-between;gap:12px}
+.playerHead{padding:6px 6px;font-size:.95rem}.playerHead strong{color:#484664;text-align:center}.playerHead span{white-space:nowrap;font-weight:600}
+.stage{display:grid;grid-template-columns:46% 54%;align-items:center;min-height:clamp(470px,49vw,580px);background:var(--sky);position:relative;isolation:isolate;border-radius:13px;overflow:hidden}
+.stage:before,.stage:after{content:'';position:absolute;border-radius:50%;pointer-events:none;z-index:-1;background:#ffffff38}
+.stage:before{width:53%;aspect-ratio:1;right:-21%;top:-50%}.stage:after{width:24%;aspect-ratio:1;bottom:-27%;left:-9%}
+.t0{--sky:#94e6e5;--accent:#085e6b}.t1{--sky:#c5dafa;--accent:#314887}.t2{--sky:#afead6;--accent:#0f674d}.t3{--sky:#dcd4ff;--accent:#513498}
+.cover{grid-template-columns:53% 47%}
+.opening,.explain{padding:clamp(26px,4vw,58px) 0 clamp(26px,4vw,58px) clamp(26px,4vw,58px)}
+.kicker,.speaker b{font-size:.96rem;letter-spacing:.035em;font-weight:700;color:var(--accent)}
+.opening h1{font-size:clamp(2rem,4.1vw,3.55rem);line-height:1.04;letter-spacing:-.05em;max-width:16ch}
+.stage h1{margin:16px 0 20px;text-wrap:balance}
+.stage p{color:#282a4b;font-size:clamp(1.05rem,1.58vw,1.26rem);line-height:1.52}
+.opening strong{display:block;color:var(--accent);margin-top:16px;font-weight:600;font-size:1.05rem}
+.begin{margin-top:27px;color:white;background:#2c2756;border-radius:14px;min-height:52px;padding:13px 20px;gap:10px}
+.playing .begin{background:#463985}
+.student{width:100%;height:auto}.illustration{padding:15px 6% 0 0}.speaker{gap:12px}
+.speaker span{width:70px;height:70px;border-radius:50%;background:#ffffffb8;overflow:hidden;position:relative;flex:none}
+.speaker .student{position:absolute;width:187%;left:-39%;top:-14%}
+.speaker .floatObj{display:none}
+.example{background:#ffffffef;border:1px solid #fff;box-shadow:0 8px 0 #34355d13,0 12px 30px #232b5c0d;color:var(--ink);border-radius:24px;padding:13px;margin:32px clamp(22px,3.7vw,50px)}
+.scene{background:none;color:var(--ink)}.example .file{background:#f1f3fc}.scene p,.screen .note{font-size:1rem}
+.note{line-height:1.45;margin-top:8px;color:#43397d;border-left:3px solid #8976ed;padding:8px 0 8px 13px}
+.switches{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:8px}
+.switches button,.hands button,.markers button{min-height:42px;padding:8px;border-radius:10px;font-size:.94rem}
+.switches button{flex:1;background:#efeff9;color:#47456c}
+.switches [aria-pressed=true],.hands [aria-pressed=true],.markers [aria-current]{background:#5842c9;color:white}
+.screen .sheet th,.screen .sheet td{padding:9px 3px}.screen .hands td{padding:0}.hands button{width:100%;border-radius:3px}
+.formula{padding:10px 12px;font:600 1.15rem Consolas,monospace;background:#e8f8ef;border:1px solid #91dabb;border-radius:8px}
+.screen .boxes{justify-content:center;gap:7px}.screen .boxes b{border:2px solid #46a885;border-top-width:8px;padding:10px 7%;background:#f4fffb}
+.final .btn{width:auto;margin-top:22px}
+.task{grid-template-columns:38% 62%;padding:28px;gap:0;align-items:center}
+.taskTitle{padding:16px 30px 16px 8px}.taskTitle .scene{padding:14px 0 0}.practice{background:white;border-radius:20px;padding:16px 20px;min-width:0}
+.practice .cases{margin-top:0}.practice .sortrow:first-child{padding-top:0}.task .activity p{font-size:.98rem}
+.task .scene .mail{font-size:.92rem;padding:14px}.task .mail p{font-size:.96rem}
+.screen mark{background:#ffdf80;color:#382a22}.playerFoot{padding:0 6px}
+.playLine{height:5px;border-radius:9px;background:#e8e7f2;margin:14px 0 12px;overflow:hidden}.playLine i{height:100%;display:block;background:linear-gradient(90deg,#5342d1,#9963e3);transition:width .14s linear}
+.media{gap:7px}.media button,.markers button{display:grid;place-items:center;background:#f1f1f8;padding:0;border-radius:11px;width:43px;min-height:43px;color:#434360}
+.media #play,.turn .btn:not(.white){background:linear-gradient(120deg,#5240cb,#9341b8);color:white}
+#rate{width:57px}#elapsed{font-size:.91rem;font-variant-numeric:tabular-nums;color:#4b4c6a;margin-left:6px;white-space:nowrap}
+.turn{gap:10px}.turn .btn{min-height:45px;padding:11px 22px;white-space:nowrap}
+.markers{justify-content:center;gap:5px;margin:6px 0 0}.markers button{background:transparent;min-height:34px;width:36px;font-size:.89rem}
+.markers button[aria-current]{background:var(--pale);color:var(--purple);box-shadow:inset 0 0 0 1px #cabfff}
+.markers button.text{width:auto;padding:0 10px;white-space:nowrap}
+main.screen.expanded{position:fixed;inset:0;z-index:200;width:100%;height:100%;padding:0;background:#f7f7fc;overflow:auto;display:block}
+.expanded .card{max-width:1500px;margin:auto;border:0;border-radius:0}.expanded .stage{min-height:calc(100svh - 188px)}
+@media(hover:hover){.media button:hover,.markers button:enabled:hover,.switches button:hover,.begin:hover,.hands button:hover{box-shadow:inset 0 0 0 2px #8e7be2}}
+@keyframes present{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes sidein{from{opacity:0;transform:translateX(26px)}to{opacity:1;transform:none}}
+@keyframes hoverIcon{50%{transform:translateY(-8px)}}
+@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}
+@media(prefers-reduced-motion:no-preference){
+ .opening,.explain,.taskTitle{animation:present .42s ease both}.illustration,.example,.practice{animation:sidein .48s .08s ease both}
+ .stage h1,.opening p,.opening strong,.explain p,.example .scene>*{animation:present .35s ease both}
+ .stage h1{animation-delay:.1s}.opening p,.explain p{animation-delay:.28s}.opening strong{animation-delay:.5s}.example .scene>:nth-child(2){animation-delay:.35s}.example .scene>:nth-child(3){animation-delay:.55s}
+ .playing .eyes{transform-origin:190px 149px;animation:blink 4s infinite}
+ .playing .floatObj{animation:hoverIcon 2.8s ease-in-out infinite}.playing .other{animation-delay:-1s}
+}
+@media(max-width:980px){
+ .example{margin:22px;padding:9px}.example .scene{padding:12px}.stage h1{font-size:1.8rem}.cover h1{font-size:2.35rem}
+ .task{padding:15px}.practice{padding:14px}.taskTitle{padding-right:15px}
+}
+@media(max-width:800px){
+ .task{display:block}.taskTitle{padding:10px 4px 17px}.practice{padding:14px}.taskTitle .scene{padding:10px 0 0}
+ .controls{flex-wrap:wrap}.media{gap:5px}.turn .btn{padding-inline:16px}
+ .stage:not(.task){grid-template-columns:45% 55%}.opening,.explain{padding-left:22px}.stage p{font-size:1.02rem}.example{margin:15px}
+}
+@media(max-width:710px){
+ main.screen{width:100%;padding:0;justify-content:flex-start;background:#fff}.screen .card{padding:0 10px 10px;border-radius:0;box-shadow:none;border:0}
+ .stage:not(.task){display:flex;flex-direction:column;justify-content:center;align-items:stretch}
+ .stage{min-height:0}.expanded .stage{min-height:0}.playerHead{padding:4px 3px}.playerHead strong{display:none}.playerHead span{font-size:.92rem}
+ .opening,.explain{padding:22px 18px 0}.opening strong{font-size:.97rem;margin-top:10px}
+ .stage h1{font-size:1.52rem;line-height:1.14;margin:12px 0}.cover h1{font-size:1.95rem;max-width:none}
+ .illustration{width:100%;padding:0;margin:0 auto -6px;text-align:center}.illustration .student{width:min(69%,235px)}
+ .begin{margin:17px 0 0;min-height:46px;font-size:.98rem}
+ .example{margin:17px 12px 19px;border-radius:16px;padding:5px}.example .scene{padding:9px}.speaker span{width:46px;height:46px}
+ .stage p,.scene p{font-size:1rem}.scene .note{font-size:.95rem}
+ .playerFoot{padding:0 2px}.controls{gap:12px}.media,.turn{width:100%;justify-content:space-between}.media{gap:4px}
+ .media button{width:40px;min-height:42px}.media #rate{width:48px;font-size:.92rem}#elapsed{margin:0;font-size:.82rem}
+ .turn .btn{flex:1}.markers{margin-top:10px;gap:2px}.markers button.text{padding-inline:4px}.task{padding:12px 9px}.practice{padding:12px}
+ .task .file{font-size:.9rem}.screen .sheet th,.screen .sheet td{font-size:.84rem;padding:8px 2px}.screen .hands td{padding:0}
+ .practice .pair .pick{font-size:.87rem;padding:6px}.practice .file b{width:45px;padding:5px 3px}
+ .taskTitle{padding:4px 5px 12px}.example .paper{padding:10px}.scene pre{padding:9px;font-size:.85rem}
+}
+@media(max-width:360px){.media button{width:36px;min-height:40px}.media #rate{width:42px}#elapsed{font-size:.78rem}.switches button{padding:7px;font-size:.86rem}.screen .sheet th,.screen .sheet td{font-size:.78rem}.screen .hands td{padding:0}.stage .kicker{font-size:.89rem}.stage p{font-size:.96rem}.opening,.explain{padding:16px 14px 0}.screen .boxes b{padding-inline:6%}}
+
+.screen .stage,.screen .card{overflow:clip}
+@media(min-width:801px){
+ main.screen{padding-block:8px}.stage{min-height:clamp(425px,calc(100svh - 202px),590px)}.expanded .stage{min-height:calc(100svh - 196px)}
+ .illustration .student{max-height:clamp(360px,calc(100svh - 250px),490px)}
+ .playerHead{padding-block:3px}.playerFoot{padding-bottom:0}
+ .screen .stage .opening,.screen .stage .explain{padding-block:24px}
+ .stage.task{padding-block:17px}
+}
+@media(max-height:760px) and (min-width:801px){
+ .screen .stage h1{margin-block:12px}.screen .cover h1{font-size:clamp(2rem,4vw,2.95rem)}
+ .screen .card{padding-bottom:5px}.screen .stage p{font-size:1.04rem}.screen .example{margin-block:15px}
+ .screen .playLine{margin-block:10px}.screen .markers{margin-top:4px}
+}
+@media(max-width:710px){.stage:not(.task){justify-content:flex-start}.screen .illustration .student{width:min(63%,216px)}.screen .stage .file span{overflow-wrap:anywhere;min-width:0}}
 
 .btn.text{background:none;color:var(--purple);width:auto;padding-inline:0}.setup .capbar{margin-top:-6px}.nav.short{grid-template-columns:repeat(5,1fr)}</style></head>
 <body><main><p>Чтобы пройти тест, откройте страницу в браузере с включённым JavaScript.</p></main>
@@ -524,21 +626,202 @@ function pick(row,v,t,report=false){
  return `<button type="button" class="pick" data-row="${row}" data-value="${v}" aria-pressed="${chosen[row]===v}" ${feedback?'disabled':''}>${h}</button>`
 }
 function remark(ok,text){return `<div class="remark ${ok?'good':'bad'}"><strong>${ok?'Верно.':'Есть ошибка.'}</strong> ${text}</div>`}
-function showSlide(){
+function student(i){
+const lena=i===0||i===2,shirt=lena?'#5749ba':'#0e827d';
+return `<svg class="student" viewBox="0 0 400 365" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<circle cx="200" cy="188" r="151" fill="#fff" opacity=".58"/>
+<path d="M56 202C-5 72 161 51 310 114s41 216-148 174" stroke="#39426d" stroke-width="2" opacity=".48" stroke-dasharray="4 7" fill="none"/>
+<g class="floatObj"><circle cx="63" cy="117" r="40" fill="#fff"/><circle cx="63" cy="117" r="32" fill="#ffca78"/>
+<g transform="translate(43,97) scale(1.65)" fill="none" stroke="#252852" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="${paths[slides[i].symbol]}"/></g></g>
+<g class="floatObj other"><path d="M280 40q0-12 12-12h70q12 0 12 12v41q0 12-12 12h-44l-22 16V93h-5q-11 0-11-12z" fill="#fff"/>
+<path d="M309 60l12 12 23-26" stroke="#128775" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" fill="none"/></g>
+<path d="M86 46h21m-10-10v20M352 179h24m-12-12v24" stroke="white" stroke-width="6" stroke-linecap="round"/>
+<g class="figure">
+${lena?'<path d="M125 165q-5-86 57-95 80-9 85 81c2 30 55 74 9 113-50 37-139 23-161-3-31-40 8-54 10-96" fill="#312843"/><circle cx="163" cy="71" r="44" fill="#312843"/><path d="M132 100q27-29 64-12" fill="none" stroke="#fe967b" stroke-width="11"/>':''}
+<path d="M82 339l16-78q5-34 46-44l47-11 52 11q35 7 47 43l18 79" fill="${shirt}"/>
+<path d="M149 215l40 56 48-56 33 8-10 116H119l-5-111Z" fill="#fafbff"/>
+<path d="M166 168v42l-12 6q35 50 76-1l-14-6v-41" fill="#f3a978"/>
+<path d="M166 188q24 26 50 12v-21h-50Z" fill="#cd6b53"/>
+<path d="M155 209l-19 10 5 38 22-13 25 29 24-29 24 13 9-37-15-10-40 48Z" fill="#e1e3ff"/>
+<path d="M150 221l8 29 13 7 20 47 19-47 13-7 8-27" fill="none" stroke="${shirt}" stroke-width="4"/>
+<g class="head">
+<g fill="#f6ad7c"><ellipse cx="134" cy="149" rx="14" ry="17"/><ellipse cx="247" cy="149" rx="14" ry="17"/></g>
+<path d="M134 125q1-54 56-54t57 54l-4 35c-3 23-32 48-52 48s-50-23-54-48Z" fill="#ffc194"/>
+${lena?`<path d="M126 136q-13-69 59-72 71-1 67 72-40-3-68-39-22 34-58 39" fill="#312843"/><circle cx="129" cy="164" r="5" fill="#ffd377"/><circle cx="250" cy="164" r="5" fill="#ffd377"/>`:
+`<path d="M136 149q-22-19-14-60l11 1c-12-31 34-46 64-39q24 5 39-2 2 15-6 21 41 5 19 76l-14-45c-18 17-70 18-88 9Z" fill="#3a2a3a"/><path d="M145 83q18-17 42-13" stroke="#694452" stroke-width="7" stroke-linecap="round" fill="none"/>`}
+<path d="M152 133q9-6 19-1m39 0q11-5 19 1" stroke="#412d3f" stroke-linecap="round" stroke-width="4" fill="none"/>
+<g fill="#372841" class="eyes"><ellipse cx="163" cy="149" rx="4" ry="6"/><ellipse cx="217" cy="149" rx="4" ry="6"/></g>
+<path d="M190 148l-4 14 7 1" stroke="#db7856" stroke-width="3" stroke-linecap="round" fill="none"/>
+<path d="M177 176q14 15 28 0" stroke="#8e3f40" stroke-width="3" stroke-linecap="round" fill="white"/>
+${lena?'<g fill="#fb947a"><ellipse cx="155" cy="164" rx="9" ry="5"/><ellipse cx="223" cy="164" rx="9" ry="5"/></g>':'<g fill="none" stroke="#293357" stroke-width="4"><rect x="141" y="136" width="41" height="27" rx="11"/><rect x="199" y="136" width="41" height="27" rx="11"/><path d="M182 145h17M131 139l11 4m98 0 10-4"/></g>'}
+</g>
+<path d="M131 281h27v37h-27z" fill="#d2e8f4"/><path d="M144 288v13m-7-6h14" stroke="#0e827d" stroke-width="5"/>
+<path d="M0 333q0-5 7-5h386q7 0 7 5v8H0z" fill="#433969"/>
+<path d="M39 312h76q8 0 8 8v8H39Z" fill="#fc926d"/><path d="M50 296h63v16H50Z" fill="#ffcf7e"/>
+<path d="M157 328l22-102q1-7 10-7h171q7 0 5 9l-21 100z" fill="#353357"/>
+<path d="M165 328l22-100q1-5 8-5h163q5 0 4 5l-21 100z" fill="#8277dc"/>
+<path d="M119 321h222v8H119z" fill="#4a428a"/>
+<path d="M251 254h15v11h11v15h-11v11h-15v-11h-11v-15h11z" fill="#a2ffe0" transform="skewX(-10) translate(49)"/>
+</g></svg>`
+}
+
+const intros=[
+ ['Лена сдаёт первый отчёт','Как найти нужную работу, если три документа называются почти одинаково?','Разберём папки, имена и форматы файлов.'],
+ ['Илья готовит отчёт','Материалы уже подсчитаны. Как показать ход работы и результат на одной странице?','Оформим текст, добавим таблицу и сохраним PDF.'],
+ ['Лена считает упаковки','На первой полке три коробки по восемь упаковок, на второй — две по пять. Сколько всего?','Найдём ячейки, умножим и сложим значения.'],
+ ['Илья проверяет почту','«Подтвердите доступ за 10 минут, иначе расписание исчезнет». Стоит ли открывать ссылку?','Проверим адрес, тон письма и просьбу отправителя.']
+];
+function demoMarkup(i,k,base,v=0){
+ const control=(items,selected=v)=>'<div class="switches">'+items.map((label,j)=>`<button data-demo="${j}" aria-pressed="${selected===j}">${label}</button>`).join('')+'</div>';
+ const note=t=>'<div class="note" role="status">'+t+'</div>';
+ const html=(body,t)=>body+note(t);
+ if(i===0&&k===1)return html(folder('Информатика')+control(dirs)+[doc('PDF','Лекция_01_Информация'),doc('DOCX','ПР_01_Текст')][v],['Материалы преподавателя','Работы для сдачи'][v]);
+ if(i===0&&k===2)return html(control(['До','После'],v)+(v?base:doc('DOCX','Документ (2)')+doc('DOCX','Документ (10)')),v?'Вид работы · номер · тема':'Посмотрите, что изменится после переименования.');
+ if(i===0&&k===3)return html(control(['DOCX','PDF','XLSX'])+[doc('DOCX','Текст_для_правок'),doc('PDF','Отчёт_для_просмотра'),doc('XLSX','Расчёты_с_формулами')][v],['Редактируем текст и заголовки в Word.','Проверяем вид страницы перед сдачей.','Меняем числа, пересчитываем формулы.'][v]);
+ if(i===1&&k>=1&&k<=4){
+ const buttons=[[],['Обычный','Заголовок 1'],['Абзацы','Нумерация'],['Текст','Таблица 2 × 3'],['Исходник','Сохранить как PDF']][k];
+ const start=['','<div class="paper">Практическая работа № 3. Учёт материалов</div>','<div class="paper">Проверить количество папок.<br>Записать число в таблицу.<br>Сверить итог.</div>','<div class="paper">Материал Штук<br>Папка 6<br>Лист 30</div>',doc('DOCX','ПР_03_Материалы')][k];
+ return html(control(buttons)+(v?base:start),v?['','Стиль выделил название работы.','У каждого абзаца появился номер.','Теперь видно, к чему относится каждое число.','Копия готова. Исходный документ остался.'][k]:'Попробуйте команду «'+buttons[1]+'».')
+ }
+ if(i===2&&k===1){
+ const grid=[['А',3,8,24],['Б',2,5,10]],cells=grid.flat();
+ const x=v%4,y=Math.floor(v/4),tag='ABCD'[x]+(y+2);
+ return html('<table class="sheet hands"><tr><th></th>'+[...'ABCD'].map((a,j)=>'<th class="'+(j===x?'lit':'')+'">'+a+'</th>').join('')+'</tr>'+grid.map((r,l)=>'<tr><th class="'+(l===y?'lit':'')+'">'+(l+2)+'</th>'+r.map((num,j)=>`<td><button data-demo="${4*l+j}" aria-pressed="${v===4*l+j}" aria-label="Ячейка ${'ABCD'[j]}${l+2}">${num}</button></td>`).join('')+'</tr>').join('')+'</table>', '<b>'+tag+'</b> · '+['Партия','Коробок','Упаковок в коробке','Всего упаковок'][x]+' — '+cells[v]+'. Нажмите на другое значение.')
+ }
+ if(i===2&&k===2){
+ const num=v+2;
+ return html('<div class="formula">=B2*C2</div>'+control(['2 коробки','3 коробки','4 коробки'])+'<div class="boxes">'+Array(num).fill('<b>8</b>').join('')+'</div>','B2 × C2 = '+num+' × 8 = <strong>'+num*8+'</strong> упак.')
+ }
+ if(i===2&&k===3)return html(control(['D2','D3','Сумма'])+sheet([['D2'],['D3'],['D2','D3','D4']][v]),['=B2*C2 → 3 × 8 = 24','=B3*C3 → 2 × 5 = 10','=СУММ(D2:D3) → 24 + 10 = 34'][v]);
+ if(i===3&&k===1)return html(control(['Закладка','Из письма'])+'<div class="paper"><code>https://college.example'+(v?'<b class="bad">.verify.example</b>':'')+'/info</code></div>',v?'Добавилось .verify.example — это другой сайт.':'Сверяйте всё имя сайта с адресом из закладки.');
+ if(i===3&&k===2)return html(control(['От кого','Срок','Просьба'])+mail.replace(['info@fast-mail.example','Осталось 10 минут!','введите пароль и код из СМС'][v],'<mark>$&</mark>'),['Имя можно скопировать. Проверьте адрес отправителя.','Короткий срок заставляет торопиться.','Код из СМС может открыть доступ к аккаунту.'][v]);
+ if(i===3&&k===3)return html(control(['Закладка','Звонок'])+'<div class="paper"><strong>'+['Портал колледжа','Учебная часть'][v]+'</strong><p>'+['Откройте сохранённую страницу и проверьте объявления.','Наберите знакомый номер из справочника колледжа.'][v]+'</p></div>','Контакт должен быть получен независимо от письма.');
+ return base
+}
+
+const cue=[[0, 16.569, 35.625, 52.682, 73.33, 90.932, 107.022], [0, 16.385, 31.092, 48.35, 64.385, 83.522, 98.891, 115.679], [0, 17.353, 36.232, 54.917, 73.722, 87.9, 104.482], [0, 17.065, 34.013, 53.118, 70.629, 87.088, 106.867]],audioSources=["voice/files.mp3","voice/word.mp3","voice/excel.mp3","voice/safety.mp3"];
+const voice=new Audio();
+voice.preload='metadata';
+let currentTrack=-1,rate=1,playing=false,expanded=false,playingAt=0,clockHandle=0,mediaVersion=0;
+Object.assign(paths,{play:'M7 4L20 12 7 20Z',pause:'M7 4h3v16H7zM14 4h3v16h-3z',sound:'M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8m3-11q7 7 0 14',mute:'M3 9h4l5-5v16l-5-5H3zM16 9l6 6m-6 0 6-6',expand:'M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6',shrink:'M9 3v6H3m12-6v6h6M3 15h6v6m6 0v-6h6',repeat:'M3 11a9 9 0 1 1 2 7M3 4v7h7'});
+const el=id=>document.getElementById(id);
+function mmss(t){let n=Math.floor(t);return Math.floor(n/60)+':'+String(n%60).padStart(2,'0')}
+function mediaBtn(id,label,ico){return `<button id="${id}" data-media="${id}" title="${label}" aria-label="${label}">${icon(ico,19)}</button>`}
+function labelBtn(id,label,ico){
+ const b=el(id);if(!b)return;
+ b.setAttribute('aria-label',label);b.title=label;b.innerHTML=icon(ico,19)
+}
+function updateBar(){
+ if(!el('play'))return;
+ labelBtn('play',playing?'Пауза':'Воспроизвести',playing?'pause':'play');
+ labelBtn('sound',voice.muted?'Включить звук':'Выключить звук',voice.muted?'mute':'sound');
+ labelBtn('expand',expanded?'Свернуть':'На весь экран',expanded?'shrink':'expand');
+ el('rate').textContent=String(rate).replace('.',',')+'×';
+ const startBtn=root.querySelector('.begin');if(startBtn)startBtn.innerHTML=playing?icon('pause')+'Пауза':icon('play')+(playingAt>0?'Продолжить':'Смотреть со звуком');
+ root.classList.toggle('playing',playing);
+ root.classList.toggle('expanded',expanded);
+}
+function tick(){
+ if(!el('elapsed')||currentTrack!==topic)return;
+ const marks=cue[topic],start=marks[step],end=marks[step+1];
+ const t=playing?voice.currentTime:playingAt;
+ el('elapsed').textContent=mmss(t)+' / '+mmss(marks.at(-1));
+ el('line').style.width=Math.min(100,100*t/marks.at(-1))+'%';
+ if(playing&&t>=end-.06)finishClip()
+}
+function pauseVoice(){
+ mediaVersion++;
+ if(playing)playingAt=voice.currentTime;
+ playing=false;voice.pause();clearInterval(clockHandle);updateBar()
+}
+function closePlayer(){
+ if(currentTrack<0)return;
+ pauseVoice();currentTrack=-1;expanded=false;root.classList.remove('expanded','playing');
+ if(document.fullscreenElement===root)document.exitFullscreen().catch(()=>{});
+}
+function finishClip(){
+ if(!playing||!el('play'))return;
+ const end=cue[topic][step+1];
+ if(step>=slides[topic].pages.length-2){
+  pauseVoice();playingAt=end;tick();return
+ }
+ step++;showSlide(true)
+}
+voice.addEventListener('ended',finishClip);
+function playClip(){
+ if(!el('play')||currentTrack!==topic)return;
+ if(playingAt>=cue[topic][step+1]-.12)playingAt=cue[topic][step];
+ const ver=++mediaVersion;
+ el('audioWarning').textContent='';
+ voice.playbackRate=rate;
+ try{voice.currentTime=playingAt}catch{}
+ playing=true;updateBar();clearInterval(clockHandle);clockHandle=setInterval(tick,120);
+ voice.play().catch(()=>{
+ if(ver!==mediaVersion||!el('audioWarning'))return;
+ pauseVoice();el('audioWarning').textContent='Звук недоступен. Все объяснения есть на экране, листайте кнопкой «Далее».'
+ })
+}
+voice.addEventListener('loadedmetadata',()=>{if(currentTrack===topic&&currentTrack>=0&&playingAt>0)voice.currentTime=playingAt});
+function showSlide(auto=false){
  const i=topic,s=slides[i],n=s.pages.length,last=step===n-1,task=step===n-2;
- const [title,desc,view]=s.pages[step];
- const data={slide:step,answers:chosen,checked:feedback};
- if(last)data.done=true;
- persist(i,data);
- render(`${topbar('lessons','Презентации','<strong>Слайд '+(step+1)+' из '+n+'</strong>')}
- <div class="segments">${s.pages.map((_,k)=>'<i class="'+(k<=step?'passed':'')+'"></i>').join('')}</div>
- <div class="tag">${icon(s.symbol)}${titles[i]}</div><h1 class="slideTitle">${title}</h1><p class="lead">${desc}</p>
- ${view?'<div class="scene tone'+i+'">'+view+'</div>':''}${task?exercise(s):''}
- <div class="actions">${btn('previous','Назад','white back')}${last?link('quiz/'+s.slug,'Пройти тест по теме','btn'):btn('forward','Далее')}</div>
- ${last?'<div class="row">'+btn('rewind','С начала','text')+link('lessons','В каталог')+'</div>':''}`);
- root.classList.add('lesson');
+ const [title,desc,view]=s.pages[step],intro=intros[i];
+ if(!auto)pauseVoice();
+ if(currentTrack!==i){currentTrack=i;voice.src=audioSources[i]}
+ playingAt=cue[i][step];
+ const data={slide:step,answers:chosen,checked:feedback};if(last)data.done=true;persist(i,data);
+ const name=i%2?'Илья':'Лена';
+ const variant=i===2?[0,1,1,2][step]||0:0;
+ const scene=step===0?`<div class="opening"><div class="kicker">${intro[0]}</div><h1>${titles[i]}</h1><p>${intro[1]}</p><strong>${intro[2]}</strong>
+ <button class="begin" data-media="begin">${icon('play')}Смотреть со звуком</button></div><div class="illustration">${student(i)}</div>`:
+ task?`<div class="taskTitle"><div class="kicker">Практика</div><h1>${title}</h1><p>${desc}</p>${view?'<div class="scene">'+view+'</div>':''}</div><div class="practice">${exercise(s)}</div>`:
+ `<div class="explain"><div class="speaker"><span>${student(i)}</span><b>${last?'Итог занятия':name+' · 1 курс'}</b></div><h1>${title}</h1><p>${desc}</p>
+ ${last?link('quiz/'+s.slug,'Пройти тест по теме','btn'):''}</div><div class="example"><div class="scene" id="exampleBody">${demoMarkup(i,step,view,variant)}</div></div>`;
+ render(`<div class="playerHead">${link('lessons',icon('grid',17)+'Презентации','text inline')}<strong>${titles[i]}</strong><span>Слайд ${step+1} из ${n}</span></div>
+ <div class="stage t${i} ${!step?'cover':task?'task':last?'final':'theory'}">${scene}</div>
+ <div class="playerFoot"><div class="playLine"><i id="line"></i></div>
+ <div class="controls"><div class="media">${mediaBtn('play','Воспроизвести','play')}${mediaBtn('repeat','С начала слайда','repeat')}
+ <button id="rate" data-media="rate" aria-label="Изменить скорость" title="Скорость">1×</button>${mediaBtn('sound','Выключить звук','sound')}${mediaBtn('expand','На весь экран','expand')}<span id="elapsed"></span></div>
+ <div class="turn">${btn('previous','Назад','white')}${last?link('lessons','В каталог','btn'):btn('forward','Далее')}</div></div>
+ <div class="markers">${s.pages.map((p,j)=>`<button data-jump="${j}" aria-label="Слайд ${j+1}. ${p[0]}" title="${p[0]}" ${j===step?'aria-current="step"':''} ${j===n-1&&!feedback&&!progress(i).done?'disabled':''}>${j+1}</button>`).join('')}${last?btn('rewind','С начала','text'):''}</div><div id="audioWarning" class="tiny bad" role="status"></div></div>`);
+ root.classList.add('lesson','screen');updateBar();tick();
+ if(expanded)root.scrollTop=0;
  if(task&&feedback){const node=root.querySelector('.remark');node.tabIndex=-1;node.focus();node.scrollIntoView({block:'center'})}
 }
+function toggleFull(){
+ expanded=!expanded;updateBar();
+ if(expanded&&root.requestFullscreen)root.requestFullscreen().catch(()=>{});
+ else if(!expanded&&document.fullscreenElement===root)document.exitFullscreen().catch(()=>{});
+}
+document.addEventListener('fullscreenchange',()=>{expanded=document.fullscreenElement===root;updateBar()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing)pauseVoice()});
+window.addEventListener('pagehide',pauseVoice);
+root.addEventListener('click',ev=>{
+ const b=ev.target.closest('button');
+ if(!b||!el('play'))return;
+ if(b.dataset.demo!=null){
+  const v=+b.dataset.demo,node=el('exampleBody');
+  node.innerHTML=demoMarkup(topic,step,slides[topic].pages[step][2],v);
+  node.querySelector('[data-demo="'+v+'"]').focus({preventScroll:true});return
+ }
+ if(b.dataset.jump!=null){step=+b.dataset.jump;showSlide();return}
+ if(b.dataset.row!=null||b.dataset.act==='verify')pauseVoice();
+ switch(b.dataset.media){
+ case 'play':playing?pauseVoice():playClip();break;
+ case 'begin':if(!playing){voice.muted=false;playClip()}else pauseVoice();break;
+ case 'repeat':pauseVoice();playingAt=cue[topic][step];playClip();break;
+ case 'sound':voice.muted=!voice.muted;updateBar();break;
+ case 'rate':rate=({1:1.25,1.25:1.5,1.5:2,2:.75,'0.75':1})[rate]||1;voice.playbackRate=rate;updateBar();break;
+ case 'expand':toggleFull();break
+ }
+});
+document.addEventListener('keydown',e=>{
+ if(!el('play')||e.ctrlKey||e.altKey||e.metaKey)return;
+ if(e.key==='Escape'&&expanded&&!document.fullscreenElement)toggleFull();
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();root.querySelector('[data-act="'+(e.key==='ArrowRight'?'forward':'previous')+'"]')?.click()}
+ if(e.code==='Space'&&!e.target.closest('button')){e.preventDefault();el('play').click()}
+});
+
+
 function choosePage(){
  const s=slides[topic],p=progress(topic);
  render(`${topbar('tests','Все тесты')}<div class="tag">${icon(s.symbol)}Тест по теме</div><h1>${titles[topic]}</h1>
@@ -566,6 +849,7 @@ function doneShort(a){
  if(a==='retry')startShort(name);else navigate(a==='catalog'?'tests':'lessons')
 }
 function route(){
+ closePlayer();
  const [page,slug]=location.hash.slice(1).split('/');
  topic=slides.findIndex(s=>s.slug===slug);
  if(page==='lesson'&&topic>=0){
